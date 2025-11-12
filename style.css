@@ -1,0 +1,131 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f8ff;
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR */
+nav {
+  background-color: #994132;
+  color: rgb(253, 245, 245);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+nav .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffda79;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  background: linear-gradient(to right, #e63232, #f7a2a2);
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  color: #f3efee;
+}
+
+header p {
+  color: #333;
+  font-size: 1.2em;
+}
+
+/* KONTEN */
+.konten {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h2 {
+  color: #ad4735;
+}
+
+footer {
+  background-color: #994132;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 40px;
+}
+/* LOGIN & FORM */
+.login-container, .form-container {
+  background-color: #fff;
+  width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.login-container h2, .form-container h2 {
+  text-align: center;
+  color: #4b0082;
+}
+
+input, textarea, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #5e2b97;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #4b0082;
+}
